@@ -1,5 +1,9 @@
 # wt-deck
 
+[![CI](https://github.com/hatimbenayad/wt-deck/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/hatimbenayad/wt-deck/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/hatimbenayad/=2563eb)](https://github.com/hatimbenayad/wt-deck/releases/latest)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 Fast, zero-friction **Git Worktree, Port & `.env` Manager** built in Rust for developers running parallel coding agents (Claude Code, Codex, OpenCode, Cursor).
 
 When spinning up 3–5 parallel `git worktree` checkouts, you immediately hit three friction points: missing gitignored `.env*` files, `EADDRINUSE` port collisions on `localhost:3000`, and tedious manual cleanup after merging. **`wt-deck` solves all three in one command.**
@@ -19,6 +23,27 @@ When spinning up 3–5 parallel `git worktree` checkouts, you immediately hit th
 
 ## Installation
 
+### Install Prebuilt Binary (No Rust Toolchain Needed)
+
+**macOS (Apple Silicon):**
+```sh
+curl -fsSL https://github.com/hatimbenayad/wt-deck/releases/latest/download/wt-deck-v0.1.0-aarch64-apple-darwin.tar.gz | tar -xz
+sudo mv wt-deck /usr/local/bin/wt-deck
+```
+
+**Linux (x86_64):**
+```sh
+curl -fsSL https://github.com/hatimbenayad/wt-deck/releases/latest/download/wt-deck-v0.1.0-x86_64-unknown-linux-gnu.tar.gz | tar -xz
+sudo mv wt-deck /usr/local/bin/wt-deck
+```
+
+**Windows (PowerShell x64):**
+```powershell
+irm https://github.com/hatimbenayad/wt-deck/releases/latest/download/wt-deck-v0.1.0-x86_64-pc-windows-msvc.zip -OutFile wt-deck.zip
+Expand-Archive wt-deck.zip -DestinationPath "$env:LOCALAPPDATA\wt-deck" -Force
+```
+
+
 ### From source (Rust 1.74+)
 
 ```bash
@@ -35,6 +60,27 @@ cargo build --release
 ---
 
 ## Quick Start
+
+### Install Prebuilt Binary (No Rust Toolchain Needed)
+
+**macOS (Apple Silicon):**
+```sh
+curl -fsSL https://github.com/hatimbenayad/wt-deck/releases/latest/download/wt-deck-v0.1.0-aarch64-apple-darwin.tar.gz | tar -xz
+sudo mv wt-deck /usr/local/bin/wt-deck
+```
+
+**Linux (x86_64):**
+```sh
+curl -fsSL https://github.com/hatimbenayad/wt-deck/releases/latest/download/wt-deck-v0.1.0-x86_64-unknown-linux-gnu.tar.gz | tar -xz
+sudo mv wt-deck /usr/local/bin/wt-deck
+```
+
+**Windows (PowerShell x64):**
+```powershell
+irm https://github.com/hatimbenayad/wt-deck/releases/latest/download/wt-deck-v0.1.0-x86_64-pc-windows-msvc.zip -OutFile wt-deck.zip
+Expand-Archive wt-deck.zip -DestinationPath "$env:LOCALAPPDATA\wt-deck" -Force
+```
+
 
 ```bash
 # 1. (Optional) Scan your repo and generate .wt-deck.toml
