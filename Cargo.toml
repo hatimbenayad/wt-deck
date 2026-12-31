@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2021"
 description = "Git worktree, port, and .env manager for running parallel coding agents without port collisions."
 license = "MIT"
+homepage = "https://github.com/hatimbenayad/wt-deck"
 repository = "https://github.com/hatimbenayad/wt-deck"
 readme = "README.md"
 keywords = ["git", "worktree", "cli", "dotenv", "ports"]

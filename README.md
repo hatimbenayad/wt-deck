@@ -1,4 +1,4 @@
-# wt-deck
+﻿# wt-deck
 
 [![CI](https://github.com/hatimbenayad/wt-deck/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/hatimbenayad/wt-deck/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/hatimbenayad/=2563eb)](https://github.com/hatimbenayad/wt-deck/releases/latest)
@@ -6,18 +6,18 @@
 
 Fast, zero-friction **Git Worktree, Port & `.env` Manager** built in Rust for developers running parallel coding agents (Claude Code, Codex, OpenCode, Cursor).
 
-When spinning up 3–5 parallel `git worktree` checkouts, you immediately hit three friction points: missing gitignored `.env*` files, `EADDRINUSE` port collisions on `localhost:3000`, and tedious manual cleanup after merging. **`wt-deck` solves all three in one command.**
+When spinning up 3â€“5 parallel `git worktree` checkouts, you immediately hit three friction points: missing gitignored `.env*` files, `EADDRINUSE` port collisions on `localhost:3000`, and tedious manual cleanup after merging. **`wt-deck` solves all three in one command.**
 
 ---
 
 ## Features
 
-- **Native single binary** — Pure Rust, `<20ms` startup, zero runtime dependencies, cross-platform (**Windows**, **Linux**, **macOS**).
-- **Real `git` integration** — Shells out directly to your system `git` so SSH keys, GPG signing, hooks, credential helpers, and `.gitconfig` work identically to native git.
-- **Deterministic non-colliding ports** — Allocates verified-free port slots (`+1`, `+2`, `+3`…) tested via live `TcpListener::bind("127.0.0.1:<port>")`.
-- **Format-preserving `.env` hydration** — Copies gitignored `.env*` files while preserving comments, blank lines, key ordering, quote styles (`'...'` / `"..."`), and CRLF/LF endings; rewrites managed port keys and matching `localhost:<port>` / `127.0.0.1:<port>` URLs without touching unmanaged ports (like `DATABASE_URL`).
-- **Shared worktree state** — Persists slot state atomically in `<git-common-dir>/wt-deck/state.json`, so commands work identically from the primary repository or any child worktree.
-- **Agent-friendly output** — Minimalist monochrome + blue/gold ANSI tables for humans and `--json` output for scripts and coding agents.
+- **Native single binary** â€” Pure Rust, `<20ms` startup, zero runtime dependencies, cross-platform (**Windows**, **Linux**, **macOS**).
+- **Real `git` integration** â€” Shells out directly to your system `git` so SSH keys, GPG signing, hooks, credential helpers, and `.gitconfig` work identically to native git.
+- **Deterministic non-colliding ports** â€” Allocates verified-free port slots (`+1`, `+2`, `+3`â€¦) tested via live `TcpListener::bind("127.0.0.1:<port>")`.
+- **Format-preserving `.env` hydration** â€” Copies gitignored `.env*` files while preserving comments, blank lines, key ordering, quote styles (`'...'` / `"..."`), and CRLF/LF endings; rewrites managed port keys and matching `localhost:<port>` / `127.0.0.1:<port>` URLs without touching unmanaged ports (like `DATABASE_URL`).
+- **Shared worktree state** â€” Persists slot state atomically in `<git-common-dir>/wt-deck/state.json`, so commands work identically from the primary repository or any child worktree.
+- **Agent-friendly output** â€” Minimalist monochrome + blue/gold ANSI tables for humans and `--json` output for scripts and coding agents.
 
 ---
 
@@ -118,7 +118,7 @@ Example output:
 
 ```text
 BRANCH         PATH                         PORTS                      PREVIEW URL
-────────────────────────────────────────────────────────────────────────────────────────────
+â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 feat/auth      ../my-app-wt/feat-auth       API_PORT=8081, PORT=3001   http://localhost:3001
 feat/billing   ../my-app-wt/feat-billing    API_PORT=8082, PORT=3002   http://localhost:3002
 ```
@@ -222,4 +222,4 @@ See [SPEC.md](SPEC.md) for the complete technical specification, state file sche
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT â€” see [LICENSE](LICENSE).
